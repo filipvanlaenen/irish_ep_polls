@@ -10,7 +10,9 @@ Last result: **0.0%** (General Election of 7 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17.3% | 13.4–19.0% | 12.9–19.4% | 12.5–19.8% | 11.8–20.6% |
+| N/A | [Poll Average](average.html) | 16.2% | 14.3–18.6% | 13.8–19.2% | 13.5–19.7% | 12.7–20.5% |
+| [30 October 2026](2026-10-30-IrelandThinks.html) | Ireland Thinks <br> Sunday Independent | 15.8% | 14.5–17.3% | 14.2–17.7% | 13.9–18.0% | 13.3–18.7% |
+| [16–21 October 2026](2026-10-21-REDC.html) | RED C <br> Business Post | 15.0% | 13.7–16.6% | 13.3–17.0% | 13.0–17.4% | 12.3–18.2% |
 | [2 October 2026](2026-10-02-IrelandThinks.html) | Ireland Thinks <br> Sunday Independent | 17.8% | 16.7–19.0% | 16.4–19.3% | 16.1–19.6% | 15.6–20.2% |
 | [21–22 September 2026](2026-09-22-IpsosBA.html) | Ipsos B&A <br> The Irish Times | 18.0% | 16.6–19.5% | 16.2–19.9% | 15.9–20.3% | 15.3–21.0% |
 | [4–9 September 2026](2026-09-09-REDC.html) | RED C <br> Business Post | 14.0% | 12.6–15.5% | 12.3–15.9% | 11.9–16.2% | 11.4–17.0% |
@@ -91,17 +93,17 @@ The following table shows the probability mass function per percentage block of 
 | 7.5–8.5% | 0% | 100% |  |
 | 8.5–9.5% | 0% | 100% |  |
 | 9.5–10.5% | 0% | 100% |  |
-| 10.5–11.5% | 0.3% | 100% |  |
-| 11.5–12.5% | 2% | 99.7% |  |
-| 12.5–13.5% | 8% | 97% |  |
-| 13.5–14.5% | 12% | 89% |  |
-| 14.5–15.5% | 8% | 77% |  |
-| 15.5–16.5% | 7% | 69% |  |
-| 16.5–17.5% | 18% | 62% | Median |
-| 17.5–18.5% | 26% | 43% |  |
-| 18.5–19.5% | 14% | 18% |  |
-| 19.5–20.5% | 3% | 4% |  |
-| 20.5–21.5% | 0.5% | 0.5% |  |
+| 10.5–11.5% | 0% | 100% |  |
+| 11.5–12.5% | 0.3% | 100% |  |
+| 12.5–13.5% | 3% | 99.7% |  |
+| 13.5–14.5% | 11% | 97% |  |
+| 14.5–15.5% | 21% | 86% |  |
+| 15.5–16.5% | 23% | 65% | Median |
+| 16.5–17.5% | 18% | 43% |  |
+| 17.5–18.5% | 14% | 25% |  |
+| 18.5–19.5% | 8% | 11% |  |
+| 19.5–20.5% | 3% | 3% |  |
+| 20.5–21.5% | 0.4% | 0.5% |  |
 | 21.5–22.5% | 0% | 0% |  |
 
 
@@ -113,7 +115,9 @@ Last result: **0** seats (General Election of 7 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3 | 2–3 | 2–4 | 1–4 | 1–4 |
+| N/A | [Poll Average](average.html) | 3 | 2–3 | 1–3 | 1–3 | 1–4 |
+| [30 October 2026](2026-10-30-IrelandThinks.html) | Ireland Thinks <br> Sunday Independent | 2 | 2–3 | 2–3 | 2–3 | 1–3 |
+| [16–21 October 2026](2026-10-21-REDC.html) | RED C <br> Business Post | 2 | 1–3 | 1–3 | 1–3 | 1–3 |
 | [2 October 2026](2026-10-02-IrelandThinks.html) | Ireland Thinks <br> Sunday Independent | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | [21–22 September 2026](2026-09-22-IpsosBA.html) | Ipsos B&A <br> The Irish Times | 3 | 3 | 3 | 3–4 | 3–4 |
 | [4–9 September 2026](2026-09-09-REDC.html) | RED C <br> Business Post | 2 | 1–2 | 1–3 | 1–3 | 1–3 |
@@ -186,10 +190,10 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 4% | 100% |  |
-| 2 | 27% | 96% |  |
-| 3 | 62% | 69% | Median |
-| 4 | 7% | 7% |  |
+| 1 | 7% | 100% |  |
+| 2 | 37% | 93% |  |
+| 3 | 54% | 56% | Median |
+| 4 | 2% | 2% |  |
 | 5 | 0% | 0% |  |
 
 
