@@ -11,6 +11,7 @@ Last result: **0.0%** (General Election of 7 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 22.0% | 20.0–24.0% | 19.5–24.5% | 19.1–25.0% | 18.3–25.8% |
+| [20–26 November 2026](2026-11-26-REDC.html) | RED C <br> Business Post | 22.0% | 20.4–23.8% | 20.0–24.3% | 19.6–24.7% | 18.8–25.6% |
 | [30 October 2026](2026-10-30-IrelandThinks.html) | Ireland Thinks <br> Sunday Independent | 20.8% | 19.4–22.4% | 19.0–22.9% | 18.6–23.2% | 17.9–24.0% |
 | [16–21 October 2026](2026-10-21-REDC.html) | RED C <br> Business Post | 22.0% | 20.4–23.7% | 19.9–24.2% | 19.5–24.6% | 18.8–25.5% |
 | [2 October 2026](2026-10-02-IrelandThinks.html) | Ireland Thinks <br> Sunday Independent | 18.8% | 17.7–20.0% | 17.4–20.4% | 17.1–20.7% | 16.6–21.2% |
@@ -102,9 +103,9 @@ The following table shows the probability mass function per percentage block of 
 | 16.5–17.5% | 0.1% | 100% |  |
 | 17.5–18.5% | 0.8% | 99.9% |  |
 | 18.5–19.5% | 4% | 99.2% |  |
-| 19.5–20.5% | 13% | 95% |  |
-| 20.5–21.5% | 22% | 82% |  |
-| 21.5–22.5% | 25% | 60% | Median |
+| 19.5–20.5% | 12% | 95% |  |
+| 20.5–21.5% | 21% | 82% |  |
+| 21.5–22.5% | 25% | 61% | Median |
 | 22.5–23.5% | 20% | 36% |  |
 | 23.5–24.5% | 11% | 16% |  |
 | 24.5–25.5% | 4% | 5% |  |
@@ -122,6 +123,7 @@ Last result: **0** seats (General Election of 7 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
+| [20–26 November 2026](2026-11-26-REDC.html) | RED C <br> Business Post | 4 | 4–5 | 3–5 | 3–5 | 3–5 |
 | [30 October 2026](2026-10-30-IrelandThinks.html) | Ireland Thinks <br> Sunday Independent | 3 | 3–4 | 3–4 | 3–5 | 3–5 |
 | [16–21 October 2026](2026-10-21-REDC.html) | RED C <br> Business Post | 4 | 4–5 | 4–5 | 4–5 | 3–5 |
 | [2 October 2026](2026-10-02-IrelandThinks.html) | Ireland Thinks <br> Sunday Independent | 3 | 3–4 | 3–4 | 3–4 | 2–5 |
@@ -198,9 +200,9 @@ The following table shows the probability mass function per seat for the [poll a
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 20% | 100% |  |
-| 4 | 39% | 80% | Median |
-| 5 | 41% | 42% |  |
+| 3 | 21% | 100% |  |
+| 4 | 36% | 79% | Median |
+| 5 | 42% | 43% |  |
 | 6 | 0.9% | 0.9% |  |
 | 7 | 0% | 0% |  |
 
